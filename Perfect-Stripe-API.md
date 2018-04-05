@@ -1,5 +1,3 @@
-## Perfect Stripe API
-
 **Note:** This is a work in progress and will grow to 100% API coverage over time. Your pull requests will help this!
 
 This API will connect your Server Side Swift application with the [Stripe](https://stripe.com) payment gateway.
