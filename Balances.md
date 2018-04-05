@@ -1,4 +1,3 @@
-# Balances
 ## Get account balance
 
 Retrieves the current account balance, based on the authentication that was used to make the request.
