@@ -1,7 +1,17 @@
 ## Create a charge
 
-To charge a credit card or other payment source, you create a Charge object. If your API key is in test mode, the supplied payment source (e.g., card) won't actually be charged, although everything else will occur as if in live mode. (Stripe assumes that the charge would have completed successfully).
+To charge a credit card or other payment source, you create a Charge object. 
 
+``` swift
+var charge = Stripe.Charge()
+charge.amount = 100
+charge.currency = "CAD"
+charge.customer = customer.id
+
+let chargeResponse = try Stripe.chargeCreate(charge, sourceid: card.id)
+```
+
+If your API key is in test mode, the supplied payment source (e.g., card) won't actually be charged, although everything else will occur as if in live mode. (Stripe assumes that the charge would have completed successfully).
 
 ## Retrieve a charge
 
