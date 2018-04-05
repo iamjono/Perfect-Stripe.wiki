@@ -12,13 +12,16 @@ Version 4 of Perfect-Stripe is not a drop-in update from version 3. It is a sign
 
 Import the module by including in your Package.swift file.
 
-```
-.Package(url: "https://github.com/PerfectlySoft/Perfect-Stripe.git", majorVersion: 4)
+``` swift
+.Package(
+    url: "https://github.com/PerfectlySoft/Perfect-Stripe.git", 
+    majorVersion: 4
+)
 ```
 
 Then use in your file by importing:
 
-```
+``` swift
 import PerfectStripe
 ```
 
